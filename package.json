@@ -99,9 +99,9 @@
     "vitest": "5.1.2"
   },
   "dependencies": {
-    "@babel/parser": "7.29.11",
-    "@babel/traverse": "7.29.10",
-    "@babel/types": "7.29.11",
+    "@babel/parser": "7.29.15",
+    "@babel/traverse": "7.29.16",
+    "@babel/types": "7.29.15",
     "minimatch": "11.0.9",
     "pluralize": "8.0.0",
     "recast": "0.24.3",
