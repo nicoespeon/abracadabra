@@ -2236,12 +2236,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:26.6.3":
-  version: 26.6.3
-  resolution: "@types/node@npm:26.6.3"
+"@types/node@npm:26.6.11":
+  version: 26.6.11
+  resolution: "@types/node@npm:26.6.11"
   dependencies:
     undici-types: "npm:~8.9.0"
-  checksum: 10c0/51070287167d157d246a5ad83e6ead93aa310bbd9cc880ecd1f244a00c2a31491620f997fbbb6ba4ce164388694827999ec68c1d16c3fb64c1037056e64613c7
+  checksum: 10c0/9771f1140557ee98f65de05fdc50a4da8d0e602bbbedf206b41f679f95fb52c9a39d854ad813dc3e4f1fb9a4c22f1b4d324607eb299670c515d3ab093701e815
   languageName: node
   linkType: hard
 
@@ -2624,7 +2624,7 @@ __metadata:
     "@types/glob": "npm:9.0.0"
     "@types/jsdom": "npm:30.0.0"
     "@types/mocha": "npm:10.0.7"
-    "@types/node": "npm:26.6.3"
+    "@types/node": "npm:26.6.11"
     "@types/pluralize": "npm:0.0.33"
     "@types/sinon": "npm:22.0.2"
     "@types/vscode": "npm:1.125.0"
