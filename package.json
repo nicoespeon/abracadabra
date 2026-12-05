@@ -102,7 +102,7 @@
     "@babel/parser": "7.29.15",
     "@babel/traverse": "7.29.16",
     "@babel/types": "7.29.15",
-    "minimatch": "11.0.9",
+    "minimatch": "11.0.10",
     "pluralize": "8.0.0",
     "recast": "0.24.3",
     "ts-pattern": "5.9.2"
