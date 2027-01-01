@@ -115,6 +115,27 @@ function test() {}`;
 const hello = "world";`);
     });
 
+    it("should preserve interpreter directive (shebang) when a nested node changes", () => {
+      const code = `#!/usr/bin/env node
+
+function test() {
+  return "hello";
+}`;
+
+      const { code: result } = transform(code, {
+        StringLiteral(path) {
+          if (path.node.value === "world") return;
+          path.replaceWith(t.stringLiteral("world"));
+        }
+      });
+
+      expect(result).toBe(`#!/usr/bin/env node
+
+function test() {
+  return "world";
+}`);
+    });
+
     it("should preserve interpreter directive (shebang) when no transformation is made", () => {
       const code = `#!/usr/bin/env node
 
