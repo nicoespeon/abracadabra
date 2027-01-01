@@ -2709,7 +2709,7 @@ __metadata:
     minimatch: "npm:11.0.25"
     mocha: "npm:12.0.3"
     node-stdlib-browser: "npm:1.3.1"
-    ovsx: "npm:1.4.0"
+    ovsx: "npm:1.5.0"
     pluralize: "npm:8.0.0"
     prettier: "npm:3.9.9"
     prettier-plugin-organize-imports: "npm:4.3.0"
@@ -6763,9 +6763,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ovsx@npm:1.4.0":
-  version: 1.4.0
-  resolution: "ovsx@npm:1.4.0"
+"ovsx@npm:1.5.0":
+  version: 1.5.0
+  resolution: "ovsx@npm:1.5.0"
   dependencies:
     "@inquirer/prompts": "npm:^7.10.1"
     "@vscode/vsce": "npm:^4.0.0"
@@ -6776,7 +6776,7 @@ __metadata:
     yauzl-promise: "npm:^4.0.0"
   bin:
     ovsx: bin/ovsx
-  checksum: 10c0/a48bff1c92f6f01014d50881cd5ed7119fbb562b268e185324a3298b57ca591c4c6615a70e2e5757d9b11869443cecde45b4808c061efef08d3bfbe817728247
+  checksum: 10c0/c63c53b22e35832012e9dd54090cb093a7a6062eb3cd02d6bd011ff86360b91cb288df5bac21e90c30c97ecb0f582c502b6fd202f4bcb53e812fabafbaa2a4ee
   languageName: node
   linkType: hard
 
