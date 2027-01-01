@@ -35,8 +35,7 @@ describe("Lift Up Conditional", () => {
     doAnotherThing();
   }
 } else {
-  if (isValid)
-    {} else {
+  if (isValid) {} else {
     doAnotherThing();
   }
 }`
