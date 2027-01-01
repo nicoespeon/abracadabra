@@ -21,7 +21,9 @@
     "isolatedModules": true,
     "incremental": true,
     "tsBuildInfoFile": "out/tsconfig.tsbuildinfo",
-    "types": ["vitest/globals", "node"]
+    "types": ["vitest/globals", "node"],
+    // @types/babel__traverse can pull its own copy of @babel/types, whose types aren't compatible with ours
+    "paths": { "@babel/types": ["./node_modules/@babel/types"] }
   },
   "exclude": [
     "node_modules",
