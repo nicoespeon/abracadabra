@@ -6,12 +6,22 @@ updates:
       interval: monthly
       time: "10:00"
     open-pull-requests-limit: 10
+    # Leave time for broken or malicious releases to get caught, since we auto-merge
+    cooldown:
+      default-days: 7
     groups:
       # Babel packages depend on each other: bumping one alone duplicates @babel/types and breaks tsc
       babel:
         patterns:
           - "@babel/*"
           - "@types/babel__*"
+      minor-and-patch:
+        update-types:
+          - minor
+          - patch
+        exclude-patterns:
+          # Changes how we print code, so it often needs a fix that shouldn't block the other updates
+          - recast
     ignore:
       # Must not exceed engines.vscode, or vsce refuses to package. Bump both together when we need a newer API
       - dependency-name: "@types/vscode"
