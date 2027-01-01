@@ -2384,16 +2384,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vscode/test-electron@npm:3.1.0":
-  version: 3.1.0
-  resolution: "@vscode/test-electron@npm:3.1.0"
+"@vscode/test-electron@npm:4.0.0":
+  version: 4.0.0
+  resolution: "@vscode/test-electron@npm:4.0.0"
   dependencies:
-    http-proxy-agent: "npm:^7.0.2"
-    https-proxy-agent: "npm:^7.0.5"
     jszip: "npm:^3.10.1"
     ora: "npm:^8.1.0"
     semver: "npm:^7.6.2"
-  checksum: 10c0/94dec0f45cc35ad50bdff982b377c3160de340af92e4fb5e1fe161e6ecc9bbd3718ecf33f8776da1cfb4b80930d7e9141031ee8ae264465c86c71c99923fa9e4
+  checksum: 10c0/78c10651473d742cb9052bfe342164ce8484f6b02593e926e2cf5435d65fde07b3e07ebf5d2dbadd46b5a40e32afffb18be5764b778e8a338f5c91746ec20bf6
   languageName: node
   linkType: hard
 
@@ -2692,7 +2690,7 @@ __metadata:
     "@types/pluralize": "npm:0.0.33"
     "@types/sinon": "npm:22.0.2"
     "@types/vscode": "npm:1.125.0"
-    "@vscode/test-electron": "npm:3.1.0"
+    "@vscode/test-electron": "npm:4.0.0"
     "@vscode/vsce": "npm:4.1.1"
     chai: "npm:6.3.0"
     esbuild: "npm:0.28.2"
@@ -5034,7 +5032,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"http-proxy-agent@npm:^7.0.0, http-proxy-agent@npm:^7.0.2":
+"http-proxy-agent@npm:^7.0.0":
   version: 7.0.2
   resolution: "http-proxy-agent@npm:7.0.2"
   dependencies:
@@ -5051,7 +5049,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"https-proxy-agent@npm:^7.0.0, https-proxy-agent@npm:^7.0.1, https-proxy-agent@npm:^7.0.5":
+"https-proxy-agent@npm:^7.0.0, https-proxy-agent@npm:^7.0.1":
   version: 7.0.5
   resolution: "https-proxy-agent@npm:7.0.5"
   dependencies:
