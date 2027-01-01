@@ -2701,7 +2701,7 @@ __metadata:
     esbuild: "npm:0.28.2"
     eslint: "npm:10.16.0"
     glob: "npm:15.0.5"
-    globals: "npm:17.14.0"
+    globals: "npm:17.15.1"
     husky: "npm:9.1.7"
     hygen: "npm:6.2.11"
     jsdom: "npm:30.1.3"
@@ -4776,10 +4776,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"globals@npm:17.14.0":
-  version: 17.14.0
-  resolution: "globals@npm:17.14.0"
-  checksum: 10c0/422d17c24e87170d4aa566b97a53339ae451c2f4d78512594a7ca951cdb939bc4a85c10071e6dcf77ca63de48713a77f2e71eb9214e44880233dff2090e92731
+"globals@npm:17.15.1":
+  version: 17.15.1
+  resolution: "globals@npm:17.15.1"
+  checksum: 10c0/6b2c5e6495cfb2fbf22c4e72d0f947a84085868caf06f7dc366f25882324482f1eecccc211a9d75e01d8e6831aae9462fd4e345ae51845d8cb5aa828fc39f753
   languageName: node
   linkType: hard
 
