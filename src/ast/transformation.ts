@@ -27,19 +27,10 @@ export function transformAST(ast: AST, options: TraverseOptions): Transformed {
   const hasCodeChanged =
     standardizeEOL(transformedCode) !== standardizeEOL(code);
 
-  // Recast doesn't handle shebangs well: https://github.com/benjamn/recast/issues/376
-  // Babel parses it, but Recast messes up the printed code by omitting spaces
-  // So we end up with `#!/usr/bin/env nodeconsole.log("Hello World!")`
-  // Thus, we need to re-add the space manually.
-  const firstToken = transformedAST.tokens?.[0] ?? {};
-  const startsWithShebang = firstToken.type?.label?.startsWith("#!");
-  const newCode =
-    startsWithShebang && hasCodeChanged
-      ? transformedCode.replace(
-          `#!${firstToken.value}`,
-          `#!${firstToken.value}\n\n`
-        )
-      : transformedCode;
+  // Recast drops the blank line after a shebang when it reprints the program
+  const newCode = hasCodeChanged
+    ? transformedCode.replace(/^(#!.*)\n+/, "$1\n\n")
+    : transformedCode;
 
   return {
     code: isUsingTabs(ast) ? indentWithTabs(newCode) : newCode,

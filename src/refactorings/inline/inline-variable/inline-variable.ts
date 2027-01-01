@@ -71,13 +71,7 @@ export function createVisitor(
     VariableDeclaration(path) {
       const { node, parent } = path;
 
-      // It seems variable declaration inside a named export may have no loc.
-      // Use the named export loc in that situation.
-      if (t.isExportNamedDeclaration(parent) && !t.isSelectableNode(node)) {
-        node.loc = parent.loc;
-      }
-
-      if (!selection.isInsideNode(node)) return;
+      if (!selection.isInsidePath(path)) return;
 
       const declarations = node.declarations.filter(
         t.isSelectableVariableDeclarator
@@ -104,18 +98,9 @@ export function createVisitor(
       }
     },
     TSTypeAliasDeclaration(path) {
-      const { node, parent } = path;
+      if (!selection.isInsidePath(path)) return;
 
-      // It seems variable declaration inside a named export may have no loc.
-      // Use the named export loc in that situation.
-      if (t.isExportNamedDeclaration(parent) && !t.isSelectableNode(node)) {
-        node.loc = parent.loc;
-      }
-
-      if (!selection.isInsideNode(node)) return;
-
-      const { typeAnnotation } = node;
-      if (!t.isSelectablePath(path)) return;
+      const { typeAnnotation } = path.node;
 
       // So, this one is funny 🤡
       // We can't use `ast.isSelectableNode(typeAnnotation)` guard clause.

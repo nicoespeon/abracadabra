@@ -2721,7 +2721,7 @@ __metadata:
     prettier: "npm:3.9.9"
     prettier-plugin-organize-imports: "npm:4.3.0"
     pretty-quick: "npm:4.2.2"
-    recast: "npm:0.24.3"
+    recast: "npm:0.25.3"
     sinon: "npm:22.1.0"
     ts-pattern: "npm:5.9.2"
     tsup: "npm:9.0.0"
@@ -7336,16 +7336,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"recast@npm:0.24.3":
-  version: 0.24.3
-  resolution: "recast@npm:0.24.3"
+"recast@npm:0.25.3":
+  version: 0.25.3
+  resolution: "recast@npm:0.25.3"
   dependencies:
     ast-types: "npm:^0.16.1"
     esprima: "npm:~4.0.0"
-    source-map: "npm:~0.6.1"
+    source-map-js: "npm:^1.3.0"
     tiny-invariant: "npm:^1.3.3"
     tslib: "npm:^2.0.1"
-  checksum: 10c0/1310fa28c8447e0d6aa5b5eebf090ea1f1a861fac2b343add97e0006f38f3f601bdfed5c7dd0b4149e924705808f4d23047f8f68e25c331e7b76601a7b5624c3
+  peerDependencies:
+    acorn: ">=6.0.0"
+  peerDependenciesMeta:
+    acorn:
+      optional: true
+  checksum: 10c0/df4cd935f908a061570c239add9fe8de37efabbd9dfb77a3d420d21ab4be4365d59f88b1e0f7b95907a63345c3ebce1b18e853678d21b160cfe46c00ce0abc61
   languageName: node
   linkType: hard
 
@@ -7988,13 +7993,6 @@ __metadata:
   version: 1.3.0
   resolution: "source-map-js@npm:1.3.0"
   checksum: 10c0/c74634dba914a96d6da21a7adb0a9830f5c42d23e9f63ab7d07d13c1668ea152544ae5ea84de0b111e8c7f1830beb6293587c5649c7e896cb06743b23aba4545
-  languageName: node
-  linkType: hard
-
-"source-map@npm:~0.6.1":
-  version: 0.6.1
-  resolution: "source-map@npm:0.6.1"
-  checksum: 10c0/ab55398007c5e5532957cb0beee2368529618ac0ab372d789806f5718123cc4367d57de3904b4e6a4170eb5a0b0f41373066d02ca0735a0c4d75c7d328d3e011
   languageName: node
   linkType: hard
 

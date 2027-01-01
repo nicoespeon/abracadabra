@@ -104,7 +104,7 @@
     "@babel/types": "7.29.20",
     "minimatch": "11.0.25",
     "pluralize": "8.0.0",
-    "recast": "0.24.3",
+    "recast": "0.25.3",
     "ts-pattern": "5.9.2"
   },
   "activationEvents": [
