@@ -1,5 +1,4 @@
 export * from "./domain";
-export * from "./export-default-workaround";
 export * from "./identity";
 export * from "./logical-expression";
 export * from "./scope";

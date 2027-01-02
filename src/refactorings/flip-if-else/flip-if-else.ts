@@ -12,10 +12,6 @@ export function flipIfElse(state: RefactoringState): EditorCommand {
   }
 
   const transformedCode = updatedCode.code
-    // Recast doesn't format empty block statement as expected
-    // Until it's fixed, parse this pattern manually
-    // https://github.com/benjamn/recast/issues/612
-    .replace(/\)\n\s*{} else {/, ") {} else {")
     // Created guard clause puts the return on the next line
     // Make it one-line so it's easier to read
     .replace(/(if\s+\(.*\))\n\s*return/, "$1 return");
